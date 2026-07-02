@@ -46,7 +46,7 @@ Raw data had several columns requiring transformation before analysis:
 
 ## 🗃️ Step 2: SQL Analysis
 
-10 analysis queries in [`HR_Attrition_SQL.sql`](./HR_Attrition_SQL.sql):
+10 analysis queries in [`HR_Attrition_SQL.sql`](https://github.com/bhardwajrenuka94/HR-Attrition-Analytics/blob/main/hr%20data.sql):
 
 | # | Query | Business Question |
 |---|-------|------------------|
@@ -97,16 +97,16 @@ Avg Salary Hike = AVERAGE(HR_Attrition[PercentSalaryHike])
 A 4-page interactive dashboard with slicers synced across pages and consistent color theme (Accessible Tidal).
 
 ### Page 1 — Main Overview
-![Main Overview](./page1_overview.png)
+![Main Overview](https://github.com/bhardwajrenuka94/HR-Attrition-Analytics/blob/main/page1_overview.png)
 
 ### Page 2 — Attrition Deep Dive
-![Attrition Deep Dive](./page2_deepdive.png)
+![Attrition Deep Dive](https://github.com/bhardwajrenuka94/HR-Attrition-Analytics/blob/main/page2_deepdive.png)
 
 ### Page 3 — Employee Demographics
-![Employee Demographics](./page3_demographics.png)
+![Employee Demographics](https://github.com/bhardwajrenuka94/HR-Attrition-Analytics/blob/main/page3_demographics.png)
 
 ### Page 4 — Satisfaction & Retention
-![Satisfaction & Retention](./page4_retention.png)
+![Satisfaction & Retention](https://github.com/bhardwajrenuka94/HR-Attrition-Analytics/blob/main/page4_retention.png)
 
 | Page | Contents |
 |---|---|
